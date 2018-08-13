@@ -1,0 +1,16 @@
+Welcome to the Warm-Up-Lap wiki!
+This is a warm up exercise to get my acclimated with GitHub. Below I found data from Kaggle requesting house price prediction based on 79 factors. According to variable importance there were three that were extremely important if i created a linear regression. train <- read_csv("C:/Users/kathl/Google Drive/train.csv")
+View(train)
+mean(train$OverallCond)
+mean(train$OverallQual)
+mean(train$GrLivArea)
+hist(train$GrLivArea)
+hist(train$OverallCond)
+mean(train$OverallQual)
+hist(train$OverallQual)
+hist(train$YearBuilt)
+housepriceALL <- lm(train$SalePrice~., train)
+housepriceALL <- lm(train$SalePrice~OverallCond+OverallQual+GrLivingArea, train)
+housepriceALL <- lm(train$SalePrice~OverallCond+OverallQual+GrLivArea, train)
+housepriceALL
+summary(housepriceALL)
